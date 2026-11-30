@@ -19,7 +19,7 @@
    - RPS: `sum(rate(http_request_duration_seconds_count[1m]))`
    - доля ошибок: `sum(rate(...{status=~"5.."}[5m])) / sum(rate(...[5m]))`
    - p95: `histogram_quantile(0.95, sum by (le,route) (rate(http_request_duration_seconds_bucket[5m])))`
-4. Соберите дашборд в Grafana: RPS, error ratio, p50/p95/p99, saturation (event loop lag, CPU). Экспортируйте JSON в `ops/grafana/dashboards/`.
+4. Соберите **свой** дашборд в Grafana: RPS, error ratio, p50/p95/p99, saturation (event loop lag, CPU). Экспортируйте JSON в `ops/grafana/dashboards/` и подключите через provisioning (`dashboards.yml`). Сначала сделайте сами, потом сравните с эталоном «Taskboard: сервис и SLO» — какие панели вы не предусмотрели?
 5. Переведите логи на JSON (Fastify/pino уже делает) и добавьте `requestId` в ответ клиенту. Найдите запрос по id.
 6. Добавьте OpenTelemetry auto-instrumentation и посмотрите трейс в Jaeger (`jaegertracing/all-in-one`).
 7. Добавьте клиентскую телеметрию (Web Vitals, JS-ошибки) и сопоставьте с серверной по `requestId`.
