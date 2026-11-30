@@ -5,7 +5,7 @@
 
 ## Сквозной проект: Taskboard
 Простое приложение задач, вокруг которого строится всё: от продуктовой гипотезы до SLO и разбора инцидента.
-Референс-реализация лежит в [taskboard-reference](https://github.com/OWNER/taskboard-reference). **Не копируйте её сразу** — сначала делайте своё, потом сверяйтесь.
+Референс-реализация лежит в [taskboard-reference](https://github.com/Andriikryl/taskboard-reference). **Не копируйте её сразу** — сначала делайте своё, потом сверяйтесь.
 
 ```
 Браузер → nginx(web) → API (Fastify) → Postgres

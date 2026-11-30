@@ -6,7 +6,7 @@
 - Сеть ненадёжна: **таймауты, ретраи с backoff + jitter, отмена запросов** (`AbortController`).
 - Ретраить можно только идемпотентные запросы (или с `Idempotency-Key`).
 - **Серверное состояние ≠ клиентское.** TanStack Query: кэш, `staleTime`, инвалидация, дедупликация.
-- **Оптимистичные обновления** с откатом при ошибке — см. `toggle` в [`App.tsx`](https://github.com/OWNER/taskboard-reference/blob/main/web/src/App.tsx).
+- **Оптимистичные обновления** с откатом при ошибке — см. `toggle` в [`App.tsx`](https://github.com/Andriikryl/taskboard-reference/blob/main/web/src/App.tsx).
 - **Состояния UI:** loading / empty / error / partial — проектируются заранее.
 - **Деградация:** не белый экран, а понятное сообщение и «Повторить».
 - **Observability на клиенте:** Web Vitals (LCP, INP, CLS), ошибки JS, `X-Request-Id` для связи с серверными логами.

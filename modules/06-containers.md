@@ -12,7 +12,7 @@
 - **Теги:** неизменяемый тег по SHA коммита, а не `latest`.
 
 ## Практика
-Эталон: [`api/Dockerfile`](https://github.com/OWNER/taskboard-reference/blob/main/api/Dockerfile), [`web/Dockerfile`](https://github.com/OWNER/taskboard-reference/blob/main/web/Dockerfile), [`docker-compose.yml`](https://github.com/OWNER/taskboard-reference/blob/main/docker-compose.yml).
+Эталон: [`api/Dockerfile`](https://github.com/Andriikryl/taskboard-reference/blob/main/api/Dockerfile), [`web/Dockerfile`](https://github.com/Andriikryl/taskboard-reference/blob/main/web/Dockerfile), [`docker-compose.yml`](https://github.com/Andriikryl/taskboard-reference/blob/main/docker-compose.yml).
 1. Напишите Dockerfile для API и web (nginx со статикой и прокси `/api`).
 2. Соберите, сравните размеры: `docker images`. Уменьшите образ API и объясните как.
 3. Поднимите всю систему: `docker compose up --build`. Откройте http://localhost:8080.

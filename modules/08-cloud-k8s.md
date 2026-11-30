@@ -13,7 +13,7 @@
 - **Стоимость — тоже метрика надёжности.**
 
 ## Практика
-Эталон: [`k8s/api.yaml`](https://github.com/OWNER/taskboard-reference/blob/main/k8s/api.yaml).
+Эталон: [`k8s/api.yaml`](https://github.com/Andriikryl/taskboard-reference/blob/main/k8s/api.yaml).
 1. Поднимите локальный кластер: `kind create cluster`. Загрузите образ: `kind load docker-image api:local`.
 2. Создайте секрет `api-secrets` с `DATABASE_URL`, поднимите Postgres (Helm-чарт или StatefulSet) и примените манифесты.
 3. Эксперименты (запишите наблюдения):

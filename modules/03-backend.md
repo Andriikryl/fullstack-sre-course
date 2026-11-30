@@ -13,7 +13,7 @@
 - **Ошибки:** клиентские (4xx) и серверные (5xx) различаются — это основа будущего SLI.
 
 ## Практика
-Сверяйтесь с [`api`](https://github.com/OWNER/taskboard-reference/blob/main/api), но пишите сами.
+Сверяйтесь с [`api`](https://github.com/Andriikryl/taskboard-reference/blob/main/api), но пишите сами.
 1. Поднимите Postgres: `docker run -d -p 5432:5432 -e POSTGRES_PASSWORD=app postgres:16-alpine`.
 2. Реализуйте интерфейс `TaskRepo` и две реализации: в памяти и Postgres.
 3. Реализуйте роуты по OpenAPI. Запретите лишние поля и невалидные UUID.

@@ -23,13 +23,9 @@
 | Репозиторий | Назначение |
 |---|---|
 | **этот** (`fullstack-sre-course`) | Тексты курса: модули, задания, чек-листы |
-| [`taskboard-reference`](https://github.com/OWNER/taskboard-reference) | Рабочая эталонная реализация (API, web, Docker, CI, k8s, алерты, runbook'и) |
+| [`taskboard-reference`](https://github.com/Andriikryl/taskboard-reference) | Рабочая эталонная реализация (API, web, Docker, CI, k8s, алерты, runbook'и) |
 
 Ваш собственный проект создавайте в третьем репозитории (`taskboard-<имя>`) и сверяйтесь с эталоном только после своей попытки.
-Ссылки на эталон в модулях ведут на `OWNER/taskboard-reference` — замените `OWNER` на ваш аккаунт или организацию:
-
-```bash
-grep -rl "github.com/OWNER" . | xargs sed -i '' 's#github.com/OWNER#github.com/<ваш-логин>#g'   # macOS
-```
+Ссылки на эталон в модулях ведут на `Andriikryl/taskboard-reference`. Если делаете форк курса, замените логин в ссылках.
 
 Команды из модулей (`docker compose`, `k6`, `npm test`) выполняются из корня репозитория проекта.

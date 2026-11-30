@@ -16,7 +16,7 @@
 1. Нарисуйте C4 Container для Taskboard в Mermaid (`docs/architecture.md`).
 2. Напишите `docs/openapi.yaml` для `/api/tasks` (GET, POST, PATCH, DELETE) с примерами и схемой ошибок.
 3. Сгенерируйте типы для фронта: `npx openapi-typescript docs/openapi.yaml -o web/src/api-types.ts`.
-4. Спроектируйте схему БД и первую миграцию. Сравните с [`api/migrations/001_init.sql`](https://github.com/OWNER/taskboard-reference/blob/main/api/migrations/001_init.sql).
+4. Спроектируйте схему БД и первую миграцию. Сравните с [`api/migrations/001_init.sql`](https://github.com/Andriikryl/taskboard-reference/blob/main/api/migrations/001_init.sql).
 5. Напишите ADR (`docs/adr/0001-*.md`): почему Postgres, а не SQLite/Mongo. Формат: контекст → решение → последствия.
 6. Заполните таблицу НФТ: RPS на пике, допустимая задержка, доступность, что при потере БД (RPO/RTO).
 

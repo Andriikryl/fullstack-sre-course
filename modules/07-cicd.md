@@ -12,7 +12,7 @@
 - **DORA-метрики:** частота деплоев, lead time, change failure rate, MTTR — единственные метрики процесса, достойные внимания.
 
 ## Практика
-Эталон: [`.github/workflows/ci.yml`](https://github.com/OWNER/taskboard-reference/blob/main/.github/workflows/ci.yml).
+Эталон: [`.github/workflows/ci.yml`](https://github.com/Andriikryl/taskboard-reference/blob/main/.github/workflows/ci.yml).
 1. Создайте репозиторий на GitHub, перенесите проект.
 2. Настройте workflow: параллельно `api` и `web`, затем сборка образов; публикация только из `main` в ghcr.io.
 3. Включите защиту `main`: required checks, запрет прямого push.

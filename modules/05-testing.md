@@ -13,7 +13,7 @@
 - **Покрытие — индикатор, не цель.** 100% без проверок бесполезно.
 
 ## Практика
-Эталон: [`api/test`](https://github.com/OWNER/taskboard-reference/blob/main/api/test), [`web/src/App.test.tsx`](https://github.com/OWNER/taskboard-reference/blob/main/web/src/App.test.tsx).
+Эталон: [`api/test`](https://github.com/Andriikryl/taskboard-reference/blob/main/api/test), [`web/src/App.test.tsx`](https://github.com/Andriikryl/taskboard-reference/blob/main/web/src/App.test.tsx).
 1. API: покройте CRUD, валидацию (пустой title, лишние поля, невалидный UUID), 404, `readyz=503`.
 2. Напишите интеграционный тест с реальным Postgres (`PgRepo`) за переменной `DATABASE_URL`; пропускайте, если её нет.
 3. UI: тесты на loading, ошибку 500 + «Повторить», создание задачи.
