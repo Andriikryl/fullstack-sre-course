@@ -14,7 +14,7 @@
 ## Практика
 Эталон: метрики в [`api/src/app.ts`](https://github.com/Andriikryl/taskboard-reference/blob/main/api/src/app.ts), конфиги в [`ops`](https://github.com/Andriikryl/taskboard-reference/blob/main/ops).
 1. Поднимите стек: `docker compose up --build -d`. Prometheus: :9090, Grafana: :3001.
-2. Изучите `/metrics`. Найдите `http_request_duration_seconds_bucket` и `tasks_created_total`.
+2. Откройте готовый дашборд «Taskboard: сервис и SLO» в Grafana и посмотрите, какие вопросы он закрывает. Изучите `/metrics`. Найдите `http_request_duration_seconds_bucket` и `tasks_created_total`.
 3. Напишите PromQL (проверьте в Prometheus):
    - RPS: `sum(rate(http_request_duration_seconds_count[1m]))`
    - доля ошибок: `sum(rate(...{status=~"5.."}[5m])) / sum(rate(...[5m]))`

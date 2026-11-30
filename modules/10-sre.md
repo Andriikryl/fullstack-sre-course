@@ -16,7 +16,7 @@
 
 ## Практика
 ### A. Определите SLO
-Заполните `docs/slo.md`:
+Заполните `docs/slo.md` (шаблон: [templates/slo.md](../templates/slo.md)):
 | Пользовательский путь | SLI | SLO | Окно |
 |---|---|---|---|
 | Загрузка списка | доля `GET /api/tasks` без 5xx | 99,5% | 30 дн |
@@ -34,7 +34,7 @@ docker run --rm -i -e BASE_URL=http://host.docker.internal:3000 grafana/k6 run -
 # Linux: docker run --rm -i --network host grafana/k6 run - < ops/k6/load.js
 ```
 Запускайте из корня репозитория проекта. Откройте дашборд **«Taskboard: сервис и SLO»** (http://localhost:3001, Grafana подхватывает его автоматически) и наблюдайте за верхним рядом: SLI, сгоревший бюджет, RPS.
-Найдите точку, где p95 пересекает 300 мс. Это ваш предел на текущей конфигурации; запишите в `docs/capacity.md`, сколько реплик нужно на целевой RPS с запасом 2×.
+Найдите точку, где p95 пересекает 300 мс. Это ваш предел на текущей конфигурации; запишите в `docs/capacity.md` (шаблон: [templates/capacity.md](../templates/capacity.md)), сколько реплик нужно на целевой RPS с запасом 2×.
 
 ### D. Game day (учения)
 Сценарий 1 — всплеск ошибок:
@@ -50,7 +50,7 @@ docker run --rm -i -e BASE_URL=http://host.docker.internal:3000 grafana/k6 run -
 Сценарий 4 — «плохой релиз»: задеплойте версию с багом и откатитесь. Замерьте MTTR.
 
 ### E. Runbook и постмортем
-Следуйте [`runbooks/high-error-rate.md`](https://github.com/Andriikryl/taskboard-reference/blob/main/runbooks/high-error-rate.md) во время учений — дополните шаги, которых не хватило. Затем напишите постмортем по шаблону ниже.
+Следуйте [`runbooks/high-error-rate.md`](https://github.com/Andriikryl/taskboard-reference/blob/main/runbooks/high-error-rate.md) во время учений — дополните шаги, которых не хватило. Затем напишите постмортем по шаблону [templates/postmortem.md](../templates/postmortem.md) (краткая версия ниже).
 
 ```markdown
 # Постмортем: <название>, <дата>

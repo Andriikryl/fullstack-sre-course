@@ -35,6 +35,8 @@
 3. Проверяете себя по чек-листу «Готово, когда…». Если пункт не выполнен — модуль не пройден.
 4. Ведёте `LEARNING_LOG.md`: что сломали, что поняли.
 
+**Первый шаг:** [START_HERE.md](../START_HERE.md). Прогресс: [PROGRESS.md](../PROGRESS.md). Шаблоны: [templates/](../templates).
+
 ## Подготовка окружения
 - Node 22, pnpm или npm, Git, Docker Desktop, `kubectl` + `kind`, аккаунт GitHub.
 - Опционально: k6 (нагрузка), Playwright (e2e).
